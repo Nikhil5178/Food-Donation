@@ -1,0 +1,22 @@
+{
+  "overview": "A Food Donation Matching Platform that connects donors with volunteers to redistribute food efficiently. Donors post food availability, volunteers accept and fulfill requests, and admins track everything via a smart dashboard with AI-powered volunteer suggestions.",
+  "features": [
+    "Role-based access for donors, volunteers, and admins",
+    "Donors post food availability with location, quantity, and urgency",
+    "Volunteers browse and accept open donation requests",
+    "Smart volunteer matching based on past activity and proximity",
+    "Priority tagging for high-urgency and large-quantity donations",
+    "Admin dashboard with full tracking, search, and filters",
+    "Post status lifecycle: open → assigned → completed"
+  ],
+  "category": "productivity",
+  "tags": [
+    "food-donation",
+    "volunteer-matching",
+    "admin-dashboard",
+    "smart-suggestions",
+    "community",
+    "logistics"
+  ],
+  "last_updated": "2026-05-16T05:24:10.633Z"
+}
